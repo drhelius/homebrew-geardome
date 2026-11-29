@@ -1,9 +1,9 @@
 cask "gearcoleco" do
   arch arm: "arm64", intel: "intel"
 
-  version "1.8.1"
-  sha256 arm:   "7b6b40c122a709a331aa08c2b06cfede90d6fe5756e2d3565b4cb7a12ad6ee24",
-         intel: "dd7dc3733673b5d8282b5954ffca89f086b0ddb1cea7fca7a7d1369847de16e8"
+  version "1.8.2"
+  sha256 arm:   "d1587bd477e45d2f805a440055063593b5021c8a4771b1f8150640455c5d4f39",
+         intel: "8350e28efee6adcc29b86cb8d7e2f69d4fa7a9504f327c03bd23da84be52a13e"
 
   url "https://github.com/drhelius/Gearcoleco/releases/download/#{version}/Gearcoleco-#{version}-desktop-macos-#{arch}.zip"
   name "Gearcoleco"
