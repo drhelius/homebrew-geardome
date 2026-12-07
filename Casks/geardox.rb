@@ -1,9 +1,9 @@
 cask "geardox" do
   arch arm: "arm64", intel: "intel"
 
-  version "0.0.5"
-  sha256 arm:   "2e9596c26801f9d5899f22938dbc69d6ecf81684455bac35c26e5ed82cbf7a83",
-         intel: "60d247f2fd4328f1051f5c8873fa08448a46724565bfcc29cdca78893f83f1e9"
+  version "0.0.6"
+  sha256 arm:   "972ad1fa6a32b2a30bc826755dbd1852f1d2a5052a29e01ded1d4a96d01d3d22",
+         intel: "2e518e4e7a2a5b4c8ba34b23b69a0885e143b690b9a54ad0c02fcac75ccb2ea4"
 
   url "https://github.com/drhelius/Geardox/releases/download/#{version}/Geardox-#{version}-desktop-macos-#{arch}.zip"
   name "Geardox"
