@@ -1,9 +1,9 @@
 cask "geartowns" do
   arch arm: "arm64", intel: "intel"
 
-  version "1.0.13"
-  sha256 arm:   "6ed0402dee1c36f0db2cf55c949a9c9e913164fce4229a478a641d5e76b5e3ff",
-         intel: "fac1ffa4f4cd69c02f3c25e7430589c2d70927e76c235ba358b568cf92120af7"
+  version "1.0.14"
+  sha256 arm:   "940792f21c98868900ed6d1ea7d6187989b48462cd0a9586ad74847d772427ed",
+         intel: "86dbb1f54519c7440f725352f1a2b4a4bdc5125091629699c1fb84c5f177a5f4"
 
   url "https://github.com/drhelius/Geartowns/releases/download/#{version}/Geartowns-#{version}-desktop-macos-#{arch}.zip"
   name "Geartowns"
