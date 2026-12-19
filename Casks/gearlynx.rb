@@ -1,9 +1,9 @@
 cask "gearlynx" do
   arch arm: "arm64", intel: "intel"
 
-  version "1.2.41"
-  sha256 arm:   "f0e29af81a8e458c55284c9a1914a28ceb412588d49635555279c57eef78d3d8",
-         intel: "e45aeca4a49db5c9d3e8bd4e53ac70c55ab4a6849ceda018388c31cf6bacd232"
+  version "1.2.42"
+  sha256 arm:   "443b019028b429f99d9f551b9d27209f814dc7ff02afc315a4f59a071fdb86a3",
+         intel: "c0c7d48af4a313c899c48cdc1ba8853ea0ce279828fd04b950d6db9740108cf5"
 
   url "https://github.com/drhelius/Gearlynx/releases/download/#{version}/Gearlynx-#{version}-desktop-macos-#{arch}.zip"
   name "Gearlynx"
