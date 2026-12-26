@@ -12,6 +12,7 @@ This is the official [Homebrew](https://brew.sh) tap for [DrHelius](https://gith
 | [Geargrafx](https://github.com/drhelius/Geargrafx) | TurboGrafx-16 / PC Engine / SuperGrafx | `brew install --cask drhelius/geardome/geargrafx` |
 | [Gearlynx](https://github.com/drhelius/Gearlynx) | Atari Lynx | `brew install --cask drhelius/geardome/gearlynx` |
 | [Geartowns](https://github.com/drhelius/Geartowns) | FM Towns | `brew install --cask drhelius/geardome/geartowns` |
+| [Geardox](https://github.com/drhelius/Geardox) | MS-DOS PC/AT | `brew install --cask drhelius/geardome/geardox` |
 
 ## Installation
 
@@ -30,6 +31,7 @@ brew install --cask gearcoleco
 brew install --cask geargrafx
 brew install --cask gearlynx
 brew install --cask geartowns
+brew install --cask geardox
 ```
 
 Or install directly with a single command:
