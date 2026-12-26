@@ -1,9 +1,9 @@
 cask "geargrafx" do
   arch arm: "arm64", intel: "intel"
 
-  version "1.8.11"
-  sha256 arm:   "0d1ac7d21d64308d57493c0386bf701978810440a547f8ea9c3199c68cdbfead",
-         intel: "51fbff341bfc0ccded027acfbecb87972d8348e0f7810d59a8450a94f62f60b7"
+  version "1.9.0"
+  sha256 arm:   "82d1bcfcb1d393483ddc1ab74a40562f8c993ba6c9f32ba1f2f51512f0753075",
+         intel: "10835c3edc8b787e18ff491675e2d043de0b1a33287f765d900b7ae13d0a12fb"
 
   url "https://github.com/drhelius/Geargrafx/releases/download/#{version}/Geargrafx-#{version}-desktop-macos-#{arch}.zip"
   name "Geargrafx"
