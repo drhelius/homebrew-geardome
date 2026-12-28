@@ -1,11 +1,8 @@
 cask "geardox" do
-  arch arm: "arm64", intel: "intel"
+  version "1.1.0"
+  sha256 "26bad07c7686eceff6e609b72f302685317572f4ac0503b539473d5907752995"
 
-  version "1.0.0"
-  sha256 arm:   "ada097b7c30209c936dc9f80c433408adc190f72f1192e1c2fd90c0ca74a8a44",
-         intel: "e5b3d4e681476492144d57a6abf37dd6e10ec452fda635e4cad6db5ea8ca8e4a"
-
-  url "https://github.com/drhelius/Geardox/releases/download/#{version}/Geardox-#{version}-desktop-macos-#{arch}.zip"
+  url "https://github.com/drhelius/Geardox/releases/download/#{version}/Geardox-#{version}-desktop-macos-arm64.zip"
   name "Geardox"
   desc "MS-DOS PC/AT emulator"
   homepage "https://github.com/drhelius/Geardox"
@@ -15,6 +12,7 @@ cask "geardox" do
     strategy :github_latest
   end
 
+  depends_on arch: :arm64
   depends_on macos: :monterey
 
   container nested: "Geardox.app.zip"
