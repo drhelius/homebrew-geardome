@@ -1,11 +1,8 @@
 cask "geartowns" do
-  arch arm: "arm64", intel: "intel"
+  version "1.0.16"
+  sha256 "48daf4e3843e78b2f1b09b63b7a3529e44cb23a7302a08f180dd0733281ea86b"
 
-  version "1.0.15"
-  sha256 arm:   "5ec6427a78a747ee9ecf26401bfac54c1f5f5a7313bec0d628f8c1e4b83fd5fa",
-         intel: "431e22a911fc8e208d26169d9eeef69b0c781ac6fd6a5510161ea204fb971d88"
-
-  url "https://github.com/drhelius/Geartowns/releases/download/#{version}/Geartowns-#{version}-desktop-macos-#{arch}.zip"
+  url "https://github.com/drhelius/Geartowns/releases/download/#{version}/Geartowns-#{version}-desktop-macos-arm64.zip"
   name "Geartowns"
   desc "FM Towns emulator"
   homepage "https://github.com/drhelius/Geartowns"
@@ -15,6 +12,7 @@ cask "geartowns" do
     strategy :github_latest
   end
 
+  depends_on arch: :arm64
   depends_on macos: :monterey
 
   container nested: "Geartowns.app.zip"
