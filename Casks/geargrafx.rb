@@ -1,11 +1,8 @@
 cask "geargrafx" do
-  arch arm: "arm64", intel: "intel"
+  version "1.9.1"
+  sha256 "5f6da9ad090ea927057c64442d7e86c803dc036470c1c9c320eeda45e9ed7543"
 
-  version "1.9.0"
-  sha256 arm:   "82d1bcfcb1d393483ddc1ab74a40562f8c993ba6c9f32ba1f2f51512f0753075",
-         intel: "10835c3edc8b787e18ff491675e2d043de0b1a33287f765d900b7ae13d0a12fb"
-
-  url "https://github.com/drhelius/Geargrafx/releases/download/#{version}/Geargrafx-#{version}-desktop-macos-#{arch}.zip"
+  url "https://github.com/drhelius/Geargrafx/releases/download/#{version}/Geargrafx-#{version}-desktop-macos-arm64.zip"
   name "Geargrafx"
   desc "TurboGrafx-16 / PC Engine / SuperGrafx / PCE CD-ROM² emulator"
   homepage "https://github.com/drhelius/Geargrafx"
@@ -15,6 +12,7 @@ cask "geargrafx" do
     strategy :github_latest
   end
 
+  depends_on arch: :arm64
   depends_on macos: :monterey
 
   container nested: "Geargrafx.app.zip"
