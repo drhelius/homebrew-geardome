@@ -1,6 +1,6 @@
 cask "gearlynx" do
-  version "1.2.43"
-  sha256 "c6a16321c9fc5335d6b3fef70ab723637cf14e7d7d049c2392ff78ca4e6a1bde"
+  version "1.2.44"
+  sha256 "6e1201be608d8448528e14d64c1e8f2c1c87923feb2cd8ab623a92c400a2120c"
 
   url "https://github.com/drhelius/Gearlynx/releases/download/#{version}/Gearlynx-#{version}-desktop-macos-arm64.zip"
   name "Gearlynx"
