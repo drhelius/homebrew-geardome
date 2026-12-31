@@ -1,11 +1,8 @@
 cask "gearsystem" do
-  arch arm: "arm64", intel: "intel"
+  version "3.9.29"
+  sha256 "b6bd66e971649d5d7c6227e997880a4c6732ad0fcd472ec20076eb4802e3d40f"
 
-  version "3.9.28"
-  sha256 arm:   "254a0429f2e40d932916bfb75bd5397b199123d9d9c2d85e2042ec153cf8c35b",
-         intel: "9d89dee1cbd1ae11e6988b64363966227bfac448a311cc33aeb2e7a4e490ff07"
-
-  url "https://github.com/drhelius/Gearsystem/releases/download/#{version}/Gearsystem-#{version}-desktop-macos-#{arch}.zip"
+  url "https://github.com/drhelius/Gearsystem/releases/download/#{version}/Gearsystem-#{version}-desktop-macos-arm64.zip"
   name "Gearsystem"
   desc "Sega Master System / Game Gear / SG-1000 emulator"
   homepage "https://github.com/drhelius/Gearsystem"
@@ -15,6 +12,7 @@ cask "gearsystem" do
     strategy :github_latest
   end
 
+  depends_on arch: :arm64
   depends_on macos: :monterey
 
   container nested: "Gearsystem.app.zip"
