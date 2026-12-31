@@ -1,6 +1,6 @@
 cask "geargrafx" do
-  version "1.9.1"
-  sha256 "5f6da9ad090ea927057c64442d7e86c803dc036470c1c9c320eeda45e9ed7543"
+  version "1.9.2"
+  sha256 "8a34d1d5d536399b2406a69adaba3b2811f3a15fe1f202870fef3f1e2e78f2f6"
 
   url "https://github.com/drhelius/Geargrafx/releases/download/#{version}/Geargrafx-#{version}-desktop-macos-arm64.zip"
   name "Geargrafx"
