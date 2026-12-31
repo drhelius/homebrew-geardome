@@ -1,6 +1,6 @@
 cask "geardox" do
-  version "1.1.0"
-  sha256 "26bad07c7686eceff6e609b72f302685317572f4ac0503b539473d5907752995"
+  version "1.1.1"
+  sha256 "6806b5900460eb1a524c4a50d6527ac854d5c205ef835355e4f53e4c6ea671d2"
 
   url "https://github.com/drhelius/Geardox/releases/download/#{version}/Geardox-#{version}-desktop-macos-arm64.zip"
   name "Geardox"
