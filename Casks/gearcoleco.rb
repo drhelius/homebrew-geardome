@@ -1,11 +1,8 @@
 cask "gearcoleco" do
-  arch arm: "arm64", intel: "intel"
+  version "1.8.4"
+  sha256 "e177ba499a250fa1bce97cdbeb12baa00fc8615c7c00ad1245e712567f330485"
 
-  version "1.8.3"
-  sha256 arm:   "49d917bfe84c15c6da52471b38b5432fc54dbe04740e80ce739a3485de81d692",
-         intel: "5ae118e6c5a8525f76ea6be4eb0c558e3438a5ca4621dd00f51e10e0da00b8a2"
-
-  url "https://github.com/drhelius/Gearcoleco/releases/download/#{version}/Gearcoleco-#{version}-desktop-macos-#{arch}.zip"
+  url "https://github.com/drhelius/Gearcoleco/releases/download/#{version}/Gearcoleco-#{version}-desktop-macos-arm64.zip"
   name "Gearcoleco"
   desc "ColecoVision emulator"
   homepage "https://github.com/drhelius/Gearcoleco"
@@ -15,6 +12,7 @@ cask "gearcoleco" do
     strategy :github_latest
   end
 
+  depends_on arch: :arm64
   depends_on macos: :monterey
 
   container nested: "Gearcoleco.app.zip"
