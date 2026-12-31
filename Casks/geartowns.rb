@@ -1,6 +1,6 @@
 cask "geartowns" do
-  version "1.0.16"
-  sha256 "48daf4e3843e78b2f1b09b63b7a3529e44cb23a7302a08f180dd0733281ea86b"
+  version "1.0.17"
+  sha256 "d39a47ba92fe349d1b88694a9c689fc65c745c8fdf5064d10ad528d9a7b48caf"
 
   url "https://github.com/drhelius/Geartowns/releases/download/#{version}/Geartowns-#{version}-desktop-macos-arm64.zip"
   name "Geartowns"
